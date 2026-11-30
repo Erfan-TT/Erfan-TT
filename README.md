@@ -44,7 +44,7 @@ SystemVerilog/UVM environments for a registered 32-bit P4 (parallel-prefix) adde
 <sub>SystemVerilog · UVM · RAL · Questa</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Erfan-TT/transformer-linear-layer-accelerator"><img src="assets/accelerator_arch.jpg" alt="Dataflow of the 4x4 PE array between the three SRAM banks" width="100%"></a><br>
+<a href="https://github.com/Erfan-TT/transformer-linear-layer-accelerator"><img src="assets/accelerator_dataflow.jpg" alt="Dataflow of the 4x4 PE array between the three SRAM banks" width="100%"></a><br>
 <b><a href="https://github.com/Erfan-TT/transformer-linear-layer-accelerator">Transformer Linear-Layer Accelerator</a></b><br>
 INT8 matrix engine in SystemVerilog for the linear layers of a tiny transformer on a RISC-V SoC: a 4×4 output-stationary array of Booth/Dadda PEs with carry-save accumulation (64 MACs/cycle), banked on-chip SRAM, OBI/CSR interfaces and fused requantization. Taken through synthesis, place-and-route and gate-level power in IHP 130 nm.<br>
 <b>154 MHz at the slow corner; 466× faster on the linear-layer kernel (5.05× end to end); bit-exact on 1,037/1,037 golden-model checks.</b><br>
