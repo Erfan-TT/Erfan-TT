@@ -44,11 +44,11 @@ SystemVerilog/UVM environments for a registered 32-bit P4 (parallel-prefix) adde
 <sub>SystemVerilog · UVM · RAL · Questa</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Erfan-TT/sha256-synthesis-optimization"><img src="assets/sha256.png" alt="SHA-256 synthesis results chart" width="100%"></a><br>
-<b><a href="https://github.com/Erfan-TT/sha256-synthesis-optimization">SHA-256 Synthesis &amp; Power Optimization</a></b><br>
-Baseline vs clock gating vs clock gating + Multi-VT on a 65 nm library at 500 MHz. The RTL is the open-source Secworks core; the flow, constraints, optimization configurations and PPA analysis are my work.<br>
-<b>Clock gating cut area by 26% and dynamic power by 25%; Multi-VT cut leakage by 84% against baseline, all at timing closure.</b><br>
-<sub>Synopsys Design Compiler · PrimeTime · TCL</sub>
+<a href="https://github.com/Erfan-TT/transformer-linear-layer-accelerator"><img src="assets/accelerator.jpg" alt="Placed-and-routed layout of the linear-layer accelerator" width="100%"></a><br>
+<b><a href="https://github.com/Erfan-TT/transformer-linear-layer-accelerator">Transformer Linear-Layer Accelerator</a></b><br>
+INT8 matrix engine in SystemVerilog for the linear layers of a tiny transformer on a RISC-V SoC: a 4×4 output-stationary array of Booth/Dadda PEs with carry-save accumulation (64 MACs/cycle), banked on-chip SRAM, OBI/CSR interfaces and fused requantization. Taken through synthesis, place-and-route and gate-level power in IHP 130 nm.<br>
+<b>154 MHz at the slow corner; 466× faster on the linear-layer kernel (5.05× end to end); bit-exact on 1,037/1,037 golden-model checks.</b><br>
+<sub>SystemVerilog · Synopsys Design Compiler · Cadence Innovus · PrimePower</sub>
 </td>
 </tr>
 <tr>
@@ -71,6 +71,7 @@ BSc final project (supervisor: Prof. M. T. Lazarescu). A 4-node wireless capacit
 
 ## More projects
 
+- [SHA-256 Synthesis & Power Optimization](https://github.com/Erfan-TT/sha256-synthesis-optimization): clock gating and Multi-VT on a 65 nm library at 500 MHz; 25% less dynamic power and 84% less leakage at timing closure.
 - [Montgomery Serial Multiplier](https://github.com/Erfan-TT/montgomery-serial-multiplier): bit-serial modular multiplier in VHDL (FSMD), comparing behavioural and structural P4-adder datapaths. In progress.
 - [VHDL Digital Design](https://github.com/Erfan-TT/VHDL-Digital-Design): FPGA lab designs on the DE1-SoC: adders, multipliers, counters, FSMs.
 - [MATLAB Signal Processing](https://github.com/Erfan-TT/MATLAB-signal-processing): communication-system simulation with notch and Bessel filtering and AM multiplexing; up to 37.6 dB SIR.
